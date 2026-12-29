@@ -4,7 +4,7 @@ I'm a technical and team lead at a leading retail software company, based in Sri
 
 Much of my work has been payments: taking card and wallet integrations from the first spec, through certification, to live stores.
 
-I care about software that is stable and scales. I've built software solid enough to be distributed to enterprise customers, and I work with those customers directly: I've met with teams from Mexico, the USA, Denmark, the UK, Germany and Switzerland, both face to face and online.
+I care about software that is stable and scales. I've built software solid enough to be distributed to enterprise customers, and I work with those customers directly. I've spent three months on site with a client in Mexico, trained developers in the USA, and met with teams from Denmark, the UK, Germany and Switzerland, both face to face and online.
 
 ## How I work
 
@@ -18,9 +18,9 @@ I use AI heavily. I run multi-agent coding workflows on the latest frontier mode
 - **[reel-creator-claude-skill](https://github.com/AkilaUyanwatta/reel-creator-claude-skill)** is a Claude Code skill that turns a folder of clips into a reel, working step by step with DaVinci Resolve.
 - **[BM-Signals](https://github.com/AkilaUyanwatta/BM-Signals)** explores heart, brain and muscle signals in Python.
 
-## Before software
+## Background
 
-I studied biomedical engineering at the University of Moratuwa and co-authored [LoRadar](https://doi.org/10.1145/3431832.3431835), a tool for monitoring LoRa sensor networks (ACM SIGCOMM CCR, 2020). I've also lectured in data structures and pervasive computing, and won a bronze medal at the 2016 International Physics Olympiad.
+I have an MBA from Queen Margaret University and a biomedical engineering degree from the University of Moratuwa. I co-authored [LoRadar](https://doi.org/10.1145/3431832.3431835), a tool for monitoring LoRa sensor networks (ACM SIGCOMM CCR, 2020). I've also lectured in data structures and pervasive computing, and won a bronze medal at the 2016 International Physics Olympiad.
 
 ## Tools I use
 
