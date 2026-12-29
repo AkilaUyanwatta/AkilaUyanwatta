@@ -1,0 +1,36 @@
+# Hi, I'm Akila
+
+I'm a technical and team lead at a leading retail software company, based in Sri Lanka. We build software for large international stores. I joined as a software engineer in 2021. I now lead a customer team, settle technical designs, review code and still write it.
+
+Much of my work has been payments: taking card and wallet integrations from the first spec, through certification, to live stores.
+
+I care about software that is stable and scales. I've built software solid enough to be distributed to enterprise customers, and I work with those customers directly: I've met with teams from Mexico, the USA, Denmark, the UK, Germany and Switzerland, both face to face and online.
+
+## How I work
+
+I use AI heavily. I run multi-agent coding workflows on the latest frontier models to get as much done as I can. When a workflow proves useful, I turn it into a reusable skill, and two of those are below.
+
+## Things I've built
+
+- **[Instacheck](https://github.com/AkilaUyanwatta/Instacheck)** shows who doesn't follow you back on Instagram. It reads your own data export in the browser, so nothing is uploaded. [Try it](https://instacheck.pages.dev)
+- **[status-monitor](https://github.com/AkilaUyanwatta/status-monitor)** is a public status page designed for free hosting. It uses Node.js with no npm dependencies, and SQLite backed up continuously to Cloudflare R2.
+- **[portal-starter](https://github.com/AkilaUyanwatta/portal-starter)** is a Claude Code skill that creates a full-stack Astro, Express and MongoDB app, with sign-in, roles, an audit log and tests already in place.
+- **[reel-creator-claude-skill](https://github.com/AkilaUyanwatta/reel-creator-claude-skill)** is a Claude Code skill that turns a folder of clips into a reel, working step by step with DaVinci Resolve.
+- **[BM-Signals](https://github.com/AkilaUyanwatta/BM-Signals)** explores heart, brain and muscle signals in Python.
+
+## Before software
+
+I studied biomedical engineering at the University of Moratuwa and co-authored [LoRadar](https://doi.org/10.1145/3431832.3431835), a tool for monitoring LoRa sensor networks (ACM SIGCOMM CCR, 2020). I've also lectured in data structures and pervasive computing, and won a bronze medal at the 2016 International Physics Olympiad.
+
+## Tools I use
+
+- **AI:** Claude Code, multi-agent workflows, custom skills
+- **Languages:** Java, JavaScript, Python
+- **Web:** Node.js, Express, Astro, Tailwind CSS
+- **Data:** MongoDB, SQLite, Kafka
+- **Hosting and testing:** Docker, Cloudflare, GitHub Actions, Playwright
+- **Signals and hardware:** NumPy, SciPy, Arduino, ESP32
+
+## Contact
+
+[Message me on LinkedIn](https://www.linkedin.com/in/akilauyanwatta)
