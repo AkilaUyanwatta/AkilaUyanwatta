@@ -14,11 +14,11 @@ I use AI heavily. I run multi-agent coding workflows on the latest frontier mode
 
 ## Things I've built
 
-- **[Instacheck](https://github.com/AkilaUyanwatta/Instacheck)** shows who doesn't follow you back on Instagram. It reads your own data export in the browser, so nothing is uploaded. [Try it](https://instacheck.pages.dev)
 - **[status-monitor](https://github.com/AkilaUyanwatta/status-monitor)** is a public status page designed for free hosting. It uses Node.js with no npm dependencies, and SQLite backed up continuously to Cloudflare R2.
 - **[portal-starter](https://github.com/AkilaUyanwatta/portal-starter)** is a Claude Code skill that creates a full-stack Astro, Express and MongoDB app, with sign-in, roles, an audit log and tests already in place.
 - **[reel-creator-claude-skill](https://github.com/AkilaUyanwatta/reel-creator-claude-skill)** is a Claude Code skill that turns a folder of clips into a reel, working step by step with DaVinci Resolve.
 - **[BM-Signals](https://github.com/AkilaUyanwatta/BM-Signals)** explores heart, brain and muscle signals in Python.
+- **[Instacheck](https://github.com/AkilaUyanwatta/Instacheck)** shows who doesn't follow you back on Instagram. It reads your own data export in the browser, so nothing is uploaded. [Try it](https://instacheck.pages.dev)
 
 ## Background
 
