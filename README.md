@@ -14,6 +14,7 @@ I use AI heavily. I run multi-agent coding workflows on the latest frontier mode
 
 ## Things I've built
 
+- **[Spectrogram](https://github.com/AkilaUyanwatta/spectrogram)** lets you see music as you hear it, and trains your ear and voice. It draws the notes in a song or from your microphone, scores your singing, and teaches music theory, all in the browser. [Learn music theory](https://akilauyanwatta.github.io/spectrogram/theory.html) or [open the player](https://akilauyanwatta.github.io/spectrogram/)
 - **[status-monitor](https://github.com/AkilaUyanwatta/status-monitor)** is a public status page designed for free hosting. It uses Node.js with no npm dependencies, and SQLite backed up continuously to Cloudflare R2.
 - **[portal-starter](https://github.com/AkilaUyanwatta/portal-starter)** is a Claude Code skill that creates a full-stack Astro, Express and MongoDB app, with sign-in, roles, an audit log and tests already in place.
 - **[reel-creator-claude-skill](https://github.com/AkilaUyanwatta/reel-creator-claude-skill)** is a Claude Code skill that turns a folder of clips into a reel, working step by step with DaVinci Resolve.
