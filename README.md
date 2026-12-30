@@ -1,5 +1,7 @@
 # Hi, I'm Akila
 
+**My website: [akilauyanwatta.github.io](https://akilauyanwatta.github.io)**
+
 I'm a technical and team lead at a leading retail software company, based in Sri Lanka. We build software for large international stores. I joined as a software engineer in 2021. I now lead a customer team, settle technical designs, review code and still write it.
 
 Much of my work has been payments: taking card and wallet integrations from the first spec, through certification, to live stores.
